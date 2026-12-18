@@ -1,0 +1,1 @@
+{"coord": {"lon": 47.5079, "lat": -18.8792}, "list": [{"main": {"aqi": 1}, "components": {"co": 171.87, "no": 0.19, "no2": 0.81, "o3": 6.32, "so2": 0.17, "pm2_5": 2.47, "pm10": 4.29, "nh3": 0.71}, "dt": 1797570039}], "_city_meta": {"name": "Antananarivo", "country": "MG", "lat": -18.8792, "lon": 47.5079}}
