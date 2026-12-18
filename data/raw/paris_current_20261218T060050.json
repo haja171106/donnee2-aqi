@@ -1,0 +1,1 @@
+{"coord": {"lon": 2.3522, "lat": 48.8566}, "list": [{"main": {"aqi": 1}, "components": {"co": 145.85, "no": 0, "no2": 3.21, "o3": 57.41, "so2": 0.14, "pm2_5": 2.3, "pm10": 2.88, "nh3": 0.2}, "dt": 1797573122}], "_city_meta": {"name": "Paris", "country": "FR", "lat": 48.8566, "lon": 2.3522}}
