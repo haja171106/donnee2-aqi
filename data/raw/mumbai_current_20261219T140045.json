@@ -1,0 +1,1 @@
+{"coord": {"lon": 72.88, "lat": 19.08}, "list": [{"main": {"aqi": 5}, "components": {"co": 565.4, "no": 0, "no2": 2.57, "o3": 212.71, "so2": 19.99, "pm2_5": 169.78, "pm10": 192.41, "nh3": 0}, "dt": 1797688696}], "_city_meta": {"name": "Mumbai", "country": "IN", "lat": 19.076, "lon": 72.8777}}
