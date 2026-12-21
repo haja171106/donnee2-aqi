@@ -1,0 +1,1 @@
+{"coord": {"lon": 36.8219, "lat": -1.2921}, "list": [{"main": {"aqi": 1}, "components": {"co": 135.58, "no": 0, "no2": 0.65, "o3": 40.04, "so2": 0.24, "pm2_5": 1.54, "pm10": 2.96, "nh3": 0.41}, "dt": 1797894050}], "_city_meta": {"name": "Nairobi", "country": "KE", "lat": -1.2921, "lon": 36.8219}}
