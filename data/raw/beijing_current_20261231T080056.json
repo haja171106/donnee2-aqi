@@ -1,0 +1,1 @@
+{"coord": {"lon": 116.4074, "lat": 39.9042}, "list": [{"main": {"aqi": 2}, "components": {"co": 220.74, "no": 1, "no2": 7.42, "o3": 70.95, "so2": 8.96, "pm2_5": 5.07, "pm10": 8.1, "nh3": 1.63}, "dt": 1798704055}], "_city_meta": {"name": "Beijing", "country": "CN", "lat": 39.9042, "lon": 116.4074}}
